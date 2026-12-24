@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="680" viewBox="0 0 600 680">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F2137"/>
+      <stop offset="100%" stop-color="#244672"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="680" fill="url(#bg)"/>
+  <circle cx="480" cy="140" r="160" fill="#3B82F6" opacity="0.16"/>
+  <circle cx="300" cy="255" r="96" fill="#ffffff" opacity="0.9"/>
+  <path d="M120 620 C120 460 198 390 300 390 C402 390 480 460 480 620 Z" fill="#ffffff" opacity="0.88"/>
+  <text x="300" y="280" text-anchor="middle" fill="#0F2137" font-family="Inter,Arial,sans-serif" font-size="68" font-weight="700">RA</text>
+  <rect x="0" y="548" width="600" height="132" fill="rgba(7,17,31,0.78)"/>
+  <text x="300" y="606" text-anchor="middle" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="28" font-weight="700">Rajesh Agarwal</text>
+  <text x="300" y="642" text-anchor="middle" fill="#93c5fd" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="500">Managing Director</text>
+</svg>

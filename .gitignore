@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Production build output
+dist/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# SQLite runtime files (database auto-initializes & seeds on first start)
+server/data/*.sqlite-wal
+server/data/*.sqlite-shm
+server/data/*.sqlite
+
+# Logs & OS junk
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

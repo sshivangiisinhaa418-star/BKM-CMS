@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#11263F"/>
+      <stop offset="100%" stop-color="#214A70"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  
+      <g opacity="0.22" transform="translate(816.0000000000001, 148.5)">
+        <circle cx="95" cy="95" r="88" fill="none" stroke="#ffffff" stroke-width="14" stroke-dasharray="12 8"/>
+        <circle cx="95" cy="95" r="64" fill="#0EA5E9" opacity="0.8"/>
+        <circle cx="95" cy="95" r="46" fill="none" stroke="#ffffff" stroke-width="2"/>
+        <circle cx="245" cy="215" r="76" fill="none" stroke="#e2e8f0" stroke-width="12" stroke-dasharray="10 7"/>
+        <circle cx="245" cy="215" r="54" fill="#ffffff" opacity="0.55"/>
+      </g>
+    
+  <rect x="64" y="58" width="16" height="16" rx="3" fill="#0EA5E9"/>
+  <text x="92" y="72" fill="rgba(255,255,255,0.85)" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="1.6">BKM INDUSTRIES LIMITED</text>
+  <rect x="64" y="440" width="180" height="30" rx="6" fill="#0EA5E9" opacity="0.9"/>
+  <text x="154" y="460" text-anchor="middle" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1">OUR BUSINESSES</text>
+  <text x="64" y="525" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="44" font-weight="700">ROPP Closures</text>
+  <text x="64" y="573" fill="rgba(226,232,240,0.9)" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="400">Tamper-evident aluminium closures for spirits &amp; pharma</text>
+  <rect x="64" y="613" width="96" height="4" rx="2" fill="#0EA5E9"/>
+</svg>

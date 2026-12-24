@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10243F"/>
+      <stop offset="100%" stop-color="#1E436E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  
+      <defs>
+        <pattern id="g" width="48" height="48" patternUnits="userSpaceOnUse">
+          <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+        </pattern>
+      </defs>
+      <rect width="1200" height="675" fill="url(#g)" />
+      <circle cx="1020" cy="168.75" r="220" fill="#10B981" opacity="0.14"/>
+      <circle cx="1104" cy="526.5" r="160" fill="#ffffff" opacity="0.06"/>
+      <rect x="864" y="202.5" width="180" height="180" rx="18" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="2" transform="rotate(14 954 292.5)"/>
+    
+  <rect x="64" y="58" width="16" height="16" rx="3" fill="#10B981"/>
+  <text x="92" y="72" fill="rgba(255,255,255,0.85)" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="1.6">BKM INDUSTRIES LIMITED</text>
+  <rect x="64" y="440" width="180" height="30" rx="6" fill="#10B981" opacity="0.9"/>
+  <text x="154" y="460" text-anchor="middle" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1">WHO WE ARE</text>
+  <text x="64" y="525" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="44" font-weight="700">Our Core Values</text>
+  <text x="64" y="573" fill="rgba(226,232,240,0.9)" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="400">Integrity  |  Precision  |  Sustainability  |  Excellence</text>
+  <rect x="64" y="613" width="96" height="4" rx="2" fill="#10B981"/>
+</svg>
