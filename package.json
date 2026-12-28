@@ -4,12 +4,13 @@
   "private": true,
   "description": "Enterprise Website CMS Admin Panel for BKM Industries Limited",
   "scripts": {
-    "dev": "concurrently -n api,web -c blue,green \"node server/index.js\" \"vite\"",
-    "dev:api": "node server/index.js",
+    "dev": "concurrently -n api,web -c blue,green \"node --env-file-if-exists=.env server/index.js\" \"vite\"",
+    "dev:api": "node --env-file-if-exists=.env server/index.js",
     "dev:web": "vite",
     "build": "vite build",
-    "start": "node server/index.js",
-    "typecheck": "tsc --noEmit"
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test server/tests/smoke.test.js"
   },
   "dependencies": {
     "cors": "^2.8.5",
